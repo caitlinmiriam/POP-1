@@ -42,7 +42,6 @@ matrix[i][j] ∈ {0, 1}
 
 Input:
 
-text
 3
 1 1 1
 0 0 0
@@ -51,7 +50,6 @@ text
 
 Output:
 
-text
 Vertical all 1's: 0
 Horizontal all 1's: 1
 Vertical all 0's: 0
@@ -65,7 +63,6 @@ Right Diagonal all 0's: 0
 
 Input:
 
-text
 3
 1 1 1
 1 1 1
@@ -74,7 +71,6 @@ text
 
 Output:
 
-text
 Vertical all 1's: 3
 Horizontal all 1's: 3
 Vertical all 0's: 0
@@ -88,7 +84,6 @@ Right Diagonal all 0's: 0
 
 Input:
 
-text
 2
 0 0
 0 0
@@ -96,7 +91,6 @@ text
 
 Output:
 
-text
 Vertical all 1's: 0
 Horizontal all 1's: 0
 Vertical all 0's: 2
@@ -110,7 +104,6 @@ Right Diagonal all 0's: 1
 
 Input:
 
-text
 3
 1 0 0
 0 1 0
@@ -119,7 +112,6 @@ text
 
 Output:
 
-text
 Vertical all 1's: 0
 Horizontal all 1's: 0
 Vertical all 0's: 0
@@ -133,14 +125,12 @@ Right Diagonal all 0's: 1
 
 Input:
 
-text
 1
 1
 
 
 Output:
 
-text
 Vertical all 1's: 1
 Horizontal all 1's: 1
 Vertical all 0's: 0
