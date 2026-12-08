@@ -29,3 +29,22 @@ public class ReverseLetterDigit {
       System.out.println(new String(arr));
     }
 }
+
+// Optimization:
+
+// while (start < end) {
+//     if (!Character.isLetter(arr[start])) {
+//         start++;
+//     }
+//     else if (!Character.isLetter(arr[end])) {
+//         end--;
+//     }
+//     else {
+//         char temp = arr[start];
+//         arr[start] = arr[end];
+//         arr[end] = temp;
+
+//         start++;
+//         end--;
+//     }
+// }
