@@ -1,8 +1,6 @@
-CODE:
-
 import java.util.*;
 
-public class Main {
+public class BinaryMatrixAnalysis {
    
     public static void main(String[] args) {
       Scanner sc = new Scanner(System.in);
